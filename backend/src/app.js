@@ -17,6 +17,8 @@ app.use(express.json());
 app.use(cookieParser());
 app.use(bodyParser.urlencoded());
 
+
+//local development for frontend
 app.use(cors({
   origin: "http://localhost:5173",
   credentials: true
